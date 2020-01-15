@@ -24,3 +24,10 @@ Az `emailcim` ek helyére gépelje be az email címét, a `jelszo` helyére pedi
 Amennyiben számítógépéről szeretne aktuális képet kapni a talajnedvesség mértékéről, kérem előbb hajtsa végre a "Hozzáférés személyi számítógépről" szekciót, majd térjen vissza erre a pontra.
 1. Helyezze a kétlábú szenzort a növény földjébe olymódon, hogy ne látszódjanak a lábak.
 
+
+# Hozzáférés személyi számítógépről
+A következő programokra lesz szüksége: Xming, Putty. Az alábbi linkeken letöltheti az említett programokat.
+-https://sourceforge.net/projects/xming/
+Download gomb megnyomása utána futtassa az exe-t. Az útvonalát, ahová elmentette ezt a filet-t, jegyezze föl, mégszükség lesz rá.
+- https://www.putty.org/
+kattintson a "here" kék szövegre, hogy megkezdje a letöltést. Indítsa el a programot, majd bal oldalon keresse meg a következő menü pontot: Connection->SSH->X11. Pipálja ki az 'Enable X11 Forwarding'-t. Az 'X display location' rublikába 'localhost:0'. A 'X authority file for local display' rublikába írja bele az Xming.exe korábban feljegyzett útvonalát.
