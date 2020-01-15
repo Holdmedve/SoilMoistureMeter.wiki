@@ -17,5 +17,10 @@ sender_email = "emailcim"
     password = "jelszo"
 ``` 
 Az `emailcim` ek helyére gépelje be az email címét, a `jelszo` helyére pedig az email-éhez tartozó jelszót. Üssön Ctrl+O majd Enter, végül CTRL+X-et.
+
 ### Gratulálok ön végigcsinálta a beüzemelést
+
+# Használati útmutató
+Amennyiben számítógépéről szeretne aktuális képet kapni a talajnedvesség mértékéről, kérem előbb hajtsa végre a "Hozzáférés személyi számítógépről" szekciót, majd térjen vissza erre a pontra.
+1. Helyezze a kétlábú szenzort a növény földjébe olymódon, hogy ne látszódjanak a lábak.
 
