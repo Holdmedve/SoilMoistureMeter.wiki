@@ -3,7 +3,7 @@
  ‘smtplib’ és az ‘ssl’ könyvtárakat a következő képpen `import smtplib, ssl`. Az importálás után szükség van természetesen egy e-mail szolgáltatónál létrehozott felhasználóhoz való hozzáférésre (e-mail cím,jelszó), valamint a szerver DNS címére és portjára ahol komunikálhatunk. Erről információt itt találtam: https://realpython.com/python-send-email/.
  Én egy ‘gmail’ fiókot használtam e-mail küldésre. Néhány szolgáltató alapértelmezetten, biztonsági okokból, nem engedélyezi hogy külső, ‘idegen’ alkalmazásból küldjenek e-mailt. Ez problémát jelentett, de a következő youtube videó útmutatásként szolgált: https://www.youtube.com/watch?v=JRCJ6RtE3xU.
  Gmail esetében meg kell keresni az ugynevezett ‘lesssecureapps’(=Kevésbé biztonságos alkalmazások hozzáférése) menüt ahol az alapértelmezés átkapcsolható engedélyezettre.
-![Képkivágás](https://user-images.githubusercontent.com/45069028/72477065-0cd1aa00-37ef-11ea-84be-0f7b206a9c7d.PNG)
+![Képkivágás](https://user-images.githubusercontent.com/45069028/72477733-7dc59180-37f0-11ea-9c6d-72263c9d106a.PNG)
 * Igényesebb levél:
  Ahhoz hogy igényesebb levelet küldhessünk, amibe esetleg hivatkozás, kép stb. is kerülhet, már plusz modulra is szükség lehet. Én “MIME messages”-t használtam amihez az email.mime -ra van szükség   (`from email.mime.text import MIMEText`). ”MIME message” segítségével html nyelven formázhatjuk az üzenetünket. Ennek használatához, a fentiekben már említett oldalon (https://realpython.com/python-send-email/), szintén megtalálható a kellő imertető.
 * Kép beszúrása:
