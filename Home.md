@@ -1,0 +1,1 @@
+# A SoilMoistureMeter Fejlesztői dokumentációja
