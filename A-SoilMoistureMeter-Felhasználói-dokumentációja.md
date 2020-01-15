@@ -1,5 +1,5 @@
 ## Beüzemelés lépései
-A lépéseket csak egyszer szükséges végrehajtani.
+A lépéseket csak egyszer szükséges végrehajtani. Ha bármelyik lépésnél elakad értesítsen minket a soilmoist@gmail.com címen és a nap 24 órájában segítünk Önnek.
 1. Szerezzen egy HDMI kábelt, billentyűzetet, valamint egy monitort/tv-t. Helyezze a billentyűzet vezetékének végződését a raspberry pi USB nyílásába. Helyezze a HDMI egyik végét a raspberry megfelelő nyílásába, másik végét a tv/monitorba. Helyezze a raspberry py-hoz tartozó adaptert a falba, a másik végződését pedig a raspberry pi megfelelő nyílásába. Legfeljebb egy percen belül egy fekete hátterű szöveges felület fogadja Önt.
 2. A következő lépés a felhasználónév és jelszó megadása: gépelje be `pi`, majd nyomjon entert. Gépelje be `raspberry`, majd nyomjon entert.
 3. Ez a lépés a wifire csatlakozásról szól. Gépelje be a következőt idézőjelek nélkül `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`. A következő fogadja:
@@ -13,7 +13,9 @@ A `wifi neve` helyére írja be az otthoni wifi hálózat nevét, a `jelszó` he
 4. Gépelje be `cd SoilMoistureMeter/code` üssön entert, majd gépelje be `sudo nano emil_phy.py`. A következő 3 sor lesz a fontos: 
 ``` 
 sender_email = "emailcim"
-    receiver_email = "beemailrrypiraspPHY@gmail.com"
-    password = "WASD1234"
+    receiver_email = "emailcim"
+    password = "jelszo"
 ``` 
+Az `emailcim` ek helyére gépelje be az email címét, a `jelszo` helyére pedig az email-éhez tartozó jelszót. Üssön Ctrl+O majd Enter, végül CTRL+X-et.
+### Gratulálok ön végigcsinálta a beüzemelést
 
