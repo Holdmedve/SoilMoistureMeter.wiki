@@ -1,5 +1,3 @@
-# A SoilMoistureMeter Felhasználói dokumentációja
-
 # A SoilMoistureMeter Fejlesztői dokumentációja
 
 ## Email küldés phytonban
