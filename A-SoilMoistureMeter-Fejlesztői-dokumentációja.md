@@ -1,5 +1,6 @@
 ## Bevezető
 Felhasznált alkatrészek
+* raspberry pi 2 B
 * Ralink 5370 Wifi Dongle
 * Jumper kábelek (Anya-Anya, Apa-Anya, Apa-Apa típusú)
 * próbapanel
@@ -11,6 +12,34 @@ Cél: A szenzorral mért analóg jelet az átalakító segítségével digitáli
 
 A projektről egy kép:
 ![82529001_3009652035735354_5782159581199204352_n](https://user-images.githubusercontent.com/40375861/72483375-01877a00-3801-11ea-9bc2-3d64420ed8c0.jpg)
+
+A vezetékezés:
+![j8header-2b](https://user-images.githubusercontent.com/40375861/72483592-d0f41000-3801-11ea-9513-c13ec5f9e02d.png)
+![mcp3008-e1397762478714](https://user-images.githubusercontent.com/40375861/72483618-e406e000-3801-11ea-8b43-cd8b5a2d75c7.png)
+
+Képen látható számozás alapján - bal oldalt raspberry pin szám, jobb oldalt vezeték másik vége
+- 1 - próbapanel pozitív sín
+- 2 - YL-38 VCC láb
+- 6 - próbapanel negatív sín
+- 14 - YL-38 GND láb
+- 19 - MCP 11
+- 21 - MCP 12
+- 23 - MCP 13
+- 24 - MCP 10
+
+a próbapanelen a következőkre van még szükség:
+- pozitív sín - MCP 16
+- pozitív sín - MCP 15
+- negatív sín - MCP 14
+- negatív sín - MCP 9
+
+valamint
+
+- MCP 8 - YL-38 A0
+
+Végül az YL-38 két szabadon maradt lábát a szenzor két lábával
+
+- A putty val ssh-en keresztül össze lehet kapcsolni a raspberryt és a pc-t. Az SSH engedélyezve lett a raspberry-n. https://www.raspberrypi.org/documentation/remote-access/ssh/. Előfordult olyan probléma hogy, puttyval nem sikerült a csatlakozás, “host not found” hibaüzenetet dobott, pedig nem változtattam meg a hostname-t a raspberry-n. A megoldás ez a video volt: https://www.youtube.com/watch?v=GrDi2aDTwFM. Előfordulhat hogy a vírsuirtó felülírja a hosts file-t a system 32-ben és kikommentel mindent. Ezt a funkciót ki lehet kapcsolni de biztonsági okokból nem ajánlott.
 
 
 ## Email küldés phytonban
