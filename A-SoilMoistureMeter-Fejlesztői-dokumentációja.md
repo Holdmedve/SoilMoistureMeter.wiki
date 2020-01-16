@@ -10,6 +10,7 @@ Felhasznált alkatrészek
 Cél: A szenzorral mért analóg jelet az átalakító segítségével digitális jel formájában elküldeni a raspberry pi-nak. A mért értékeket rögzíteni egy txt file-ban, valamint ezek megjelenítése grafikon formájában az idő függvényében.
 
 A projektről egy kép:
+![82529001_3009652035735354_5782159581199204352_n](https://user-images.githubusercontent.com/40375861/72483375-01877a00-3801-11ea-9bc2-3d64420ed8c0.jpg)
 
 
 ## Email küldés phytonban
