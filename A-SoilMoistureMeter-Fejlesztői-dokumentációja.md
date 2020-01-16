@@ -11,6 +11,7 @@ Cél: A szenzorral mért analóg jelet az átalakító segítségével digitáli
 
 A projektről egy kép:
 
+
 ## Email küldés phytonban
 * Az e-mail küldése egyszerűen megvalósítható python nyelven miután importáljuk a 
  ‘smtplib’ és az ‘ssl’ könyvtárakat a következő képpen `import smtplib, ssl`. Az importálás után szükség van természetesen egy e-mail szolgáltatónál létrehozott felhasználóhoz való hozzáférésre (e-mail cím,jelszó), valamint a szerver DNS címére és portjára ahol komunikálhatunk. Erről információt itt találtam: https://realpython.com/python-send-email/.
