@@ -50,6 +50,7 @@ Az A/D konverterhez szükség volt a nevű adafruit-mcp3008 python modulra.
 * Ez a python script végzi a mérések rögzítését egy txt fileba. A 22. sorban `i = str(mcp.read_adc(7))` a hetes abból fakad, hogy a szenzor a konverter 7-es csatornájára van rácsatolva. Az új méréseket hozzáfűzi az előzőekhez, nem bántja a korábbiakat. A méréseket dátummal együtt menti el `dátum,érték` formában. Az időből a `[:19]` segítségével le lehet vágni a percnél kisebb mértékegységeket. A program addig fut ameddig a felhasználó egy Ctrl+C lenyomásával le nem állítja.
 https://keyboardinterrupt.org/catching-a-keyboardinterrupt-signal/  A billentyűlenyomást exception-ként elkapja és bezárja a megnyitotta file-t mielőtt kilép. A mérés intervalluma az `Intervall` változóban módosítható.
 ### show_graph.py
+![Untitled](https://user-images.githubusercontent.com/40375861/72486706-fc7bf800-380b-11ea-8ce5-465cf721139b.png)
 * Ez a program végzi a grafikon kirajzolását. A txt fileból kiolvassa az adatokat, listában tárolja őket, külön a 2 tengelyre. Néha ismeretlen okokból a semmit rögzített, '' ez került a txt-be ezért van szükség a `pop(-1)` re, hogy az utolsó tagot törölje. Ahhoz, hogy a metplotlib dátumokat legyen képes az x tengelyre felvenni, stringngekből datetime objektumokat készít a program. https://stackoverflow.com/questions/23644020/matplotlib-string-to-dates
 
 ### clear_data.py
