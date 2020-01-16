@@ -18,11 +18,13 @@ sender_email = "emailcim"
 ``` 
 Az `emailcim` ek helyére gépelje be az email címét, a `jelszo` helyére pedig az email-éhez tartozó jelszót. Üssön Ctrl+O majd Enter, végül CTRL+X-et.
 
+5. Helyezze a kétlábú szenzort a növény földjébe olymódon, hogy ne látszódjanak a lábak.
+
 ### Gratulálok ön végigcsinálta a beüzemelést
 
 # Használati útmutató
 Amennyiben számítógépéről szeretne aktuális képet kapni a talajnedvesség mértékéről, kérem előbb hajtsa végre a "Hozzáférés személyi számítógépről" szekciót, majd térjen vissza erre a pontra.
-1. Helyezze a kétlábú szenzort a növény földjébe olymódon, hogy ne látszódjanak a lábak.
+1. 
 
 
 # Hozzáférés személyi számítógépről
@@ -31,3 +33,5 @@ A következő programokra lesz szüksége: Xming, Putty. Az alábbi linkeken let
 Download gomb megnyomása utána futtassa az exe-t. Az útvonalát, ahová elmentette ezt a filet-t, jegyezze föl, mégszükség lesz rá.
 - https://www.putty.org/
 kattintson a "here" kék szövegre, hogy megkezdje a letöltést. Indítsa el a programot, majd bal oldalon keresse meg a következő menü pontot: Connection->SSH->X11. Pipálja ki az 'Enable X11 Forwarding'-t. Az 'X display location' rublikába 'localhost:0'. A 'X authority file for local display' rublikába írja bele az Xming.exe korábban feljegyzett útvonalát.
+Ezt követően lépjen vissza az SSH menupontba. A 'connection type' alatt jelölje be az SSH lehetőséget. 'HostName' rublikába írja be hogy raspberrypi, a port helyére írjon 22-t. Írjon be egy önnek tetsző nevet a Saved Sessions rublikába majd nyomja meg a Load gombot. Következő alkalommal csak válassza ki ezt a nevet és kattintson a load gombra.
+Alul kattintson az open gombra. A felugró ablakban nyomja meg a Yes gombot. Most visszatérhet a Használati Útmutatóhoz.
