@@ -1,3 +1,16 @@
+## Bevezető
+Felhasznált alkatrészek
+* Ralink 5370 Wifi Dongle
+* Jumper kábelek (Anya-Anya, Apa-Anya, Apa-Apa típusú)
+* próbapanel
+* YL-38 kontroller
+* YL-69 szenzor
+* MCP3008 A/D átalakító
+
+Cél: A szenzorral mért analóg jelet az átalakító segítségével digitális jel formájában elküldeni a raspberry pi-nak. A mért értékeket rögzíteni egy txt file-ban, valamint ezek megjelenítése grafikon formájában az idő függvényében.
+
+A projektről egy kép:
+
 ## Email küldés phytonban
 * Az e-mail küldése egyszerűen megvalósítható python nyelven miután importáljuk a 
  ‘smtplib’ és az ‘ssl’ könyvtárakat a következő képpen `import smtplib, ssl`. Az importálás után szükség van természetesen egy e-mail szolgáltatónál létrehozott felhasználóhoz való hozzáférésre (e-mail cím,jelszó), valamint a szerver DNS címére és portjára ahol komunikálhatunk. Erről információt itt találtam: https://realpython.com/python-send-email/.
