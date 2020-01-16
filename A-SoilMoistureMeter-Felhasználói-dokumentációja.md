@@ -24,7 +24,11 @@ Az `emailcim` ek helyére gépelje be az email címét, a `jelszo` helyére pedi
 
 # Használati útmutató
 Amennyiben számítógépéről szeretne aktuális képet kapni a talajnedvesség mértékéről, kérem előbb hajtsa végre a "Hozzáférés személyi számítógépről" szekciót, majd térjen vissza erre a pontra.
-1. 
+1. gépelje be hogy `cd SoilMoistureMeter/code`. 
+2. A mérés elindításához `python soil.py` majd enter
+3. Amennyiben kíváncsi grafikon formájában megtekinteni ez eddigi valamint az aktuális nedvességtartalmat üssön Ctrl+C -t majd gépelje be hogy `python3 show_graph.py`. Ez megjeleníti a grafikont egy külön ablakban. A mérés folytatásához zárja be az ablakot és lépjen vissza a 2. lépésre
+
+Amennyiben az eddig mért adatokat törölni szeretné gépelje be hogy `python3 clear_data.py`
 
 
 # Hozzáférés személyi számítógépről
