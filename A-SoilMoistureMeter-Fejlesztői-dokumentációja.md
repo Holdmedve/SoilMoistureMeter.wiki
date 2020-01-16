@@ -13,10 +13,11 @@ Cél: A szenzorral mért analóg jelet az átalakító segítségével digitáli
 A projektről egy kép:
 ![82529001_3009652035735354_5782159581199204352_n](https://user-images.githubusercontent.com/40375861/72483375-01877a00-3801-11ea-9bc2-3d64420ed8c0.jpg)
 
-A vezetékezés:
+
 ![j8header-2b](https://user-images.githubusercontent.com/40375861/72483592-d0f41000-3801-11ea-9513-c13ec5f9e02d.png)
 ![mcp3008-e1397762478714](https://user-images.githubusercontent.com/40375861/72483618-e406e000-3801-11ea-8b43-cd8b5a2d75c7.png)
 
+A vezetékezés:
 Képen látható számozás alapján - bal oldalt raspberry pin szám, jobb oldalt vezeték másik vége
 - 1 - próbapanel pozitív sín
 - 2 - YL-38 VCC láb
@@ -46,7 +47,13 @@ Végül az YL-38 két szabadon maradt lábát a szenzor két lábával
 * https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/mcp3008
 Az A/D konverterhez szükség volt a nevű adafruit-mcp3008 python modulra.
 ### soil.py
-* Ez a python script végzi a mérések rögzítését egy txt fileba. A 22. sorban `i = str(mcp.read_adc(7))` a hetes abból fakad, hogy a szenzor a konverter 7-es csatornájára van rácsatolva. Az új méréseket hozzáfűzi az előzőekhez, nem bántja a korábbiakat. A méréseket dátummal együtt menti el `dátum,érték` formában. Az időből a `[:19]` segítségével le lehet vágni a percnél kisebb mértékegységeket. A program addig fut ameddig a felhasználó egy Ctrl+C lenyomásával le nem állítja. A billentyűlenyomást exception-ként elkapja és bezárja a megnyitotta file-t mielőtt kilép.
+* Ez a python script végzi a mérések rögzítését egy txt fileba. A 22. sorban `i = str(mcp.read_adc(7))` a hetes abból fakad, hogy a szenzor a konverter 7-es csatornájára van rácsatolva. Az új méréseket hozzáfűzi az előzőekhez, nem bántja a korábbiakat. A méréseket dátummal együtt menti el `dátum,érték` formában. Az időből a `[:19]` segítségével le lehet vágni a percnél kisebb mértékegységeket. A program addig fut ameddig a felhasználó egy Ctrl+C lenyomásával le nem állítja.
+https://keyboardinterrupt.org/catching-a-keyboardinterrupt-signal/  A billentyűlenyomást exception-ként elkapja és bezárja a megnyitotta file-t mielőtt kilép. A mérés intervalluma az `Intervall` változóban módosítható.
+### show_graph.py
+* Ez a program végzi a grafikon kirajzolását. A txt fileból kiolvassa az adatokat, listában tárolja őket, külön a 2 tengelyre. Néha ismeretlen okokból a semmit rögzített, '' ez került a txt-be ezért van szükség a `pop(-1)` re, hogy az utolsó tagot törölje. Ahhoz, hogy a metplotlib dátumokat legyen képes az x tengelyre felvenni, stringngekből datetime objektumokat készít a program. https://stackoverflow.com/questions/23644020/matplotlib-string-to-dates
+
+### clear_data.py
+* megnyitja írásra a txt-t ezzel törölve mindent, ami eddig benne volt.
 
 ## Email küldés phytonban
 * Az e-mail küldése egyszerűen megvalósítható python nyelven miután importáljuk a 
