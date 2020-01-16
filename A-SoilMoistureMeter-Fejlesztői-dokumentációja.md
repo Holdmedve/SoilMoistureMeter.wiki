@@ -8,6 +8,8 @@ Felhasznált alkatrészek
 * YL-69 szenzor
 * MCP3008 A/D átalakító
 
+A raspberry-n Raspbian Buster Lite operációs rendszer van telepítve a kis tárhelyű SD kártya miatt - 8Gb.
+
 Cél: A szenzorral mért analóg jelet az átalakító segítségével digitális jel formájában elküldeni a raspberry pi-nak. A mért értékeket rögzíteni egy txt file-ban, valamint ezek megjelenítése grafikon formájában az idő függvényében.
 
 A projektről egy kép:
