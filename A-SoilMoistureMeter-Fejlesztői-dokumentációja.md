@@ -40,7 +40,13 @@ valamint
 Végül az YL-38 két szabadon maradt lábát a szenzor két lábával
 
 - A putty val ssh-en keresztül össze lehet kapcsolni a raspberryt és a pc-t. Az SSH engedélyezve lett a raspberry-n. https://www.raspberrypi.org/documentation/remote-access/ssh/. Előfordult olyan probléma hogy, puttyval nem sikerült a csatlakozás, “host not found” hibaüzenetet dobott, pedig nem változtattam meg a hostname-t a raspberry-n. A megoldás ez a video volt: https://www.youtube.com/watch?v=GrDi2aDTwFM. Előfordulhat hogy a vírsuirtó felülírja a hosts file-t a system 32-ben és kikommentel mindent. Ezt a funkciót ki lehet kapcsolni de biztonsági okokból nem ajánlott.
+- A grafikon megjelenítése azután lehetséges volt, hogy engedélyeztem az X11 forwarding funckiót a raspberry-n. Ehhez ki kellett venni a komment jelet a `/etc/ssh/ssh_config` file ban a `#X11Forwarding yes` sorban.
 
+## A mérésről
+* https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/mcp3008
+Az A/D konverterhez szükség volt a nevű adafruit-mcp3008 python modulra.
+### soil.py
+* Ez a python script végzi a mérések rögzítését egy txt fileba. A 22. sorban `i = str(mcp.read_adc(7))` a hetes abból fakad, hogy a szenzor a konverter 7-es csatornájára van rácsatolva. Az új méréseket hozzáfűzi az előzőekhez, nem bántja a korábbiakat. A méréseket dátummal együtt menti el `dátum,érték` formában. Az időből a `[:19]` segítségével le lehet vágni a percnél kisebb mértékegységeket. A program addig fut ameddig a felhasználó egy Ctrl+C lenyomásával le nem állítja. A billentyűlenyomást exception-ként elkapja és bezárja a megnyitotta file-t mielőtt kilép.
 
 ## Email küldés phytonban
 * Az e-mail küldése egyszerűen megvalósítható python nyelven miután importáljuk a 
